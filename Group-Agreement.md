@@ -13,4 +13,5 @@ Jack Walsh
 - Email: jack.walsh@my.jcu.edu
 - Github: Jack-Walsh
 
-PREFERRED COMMUNICATION: **Facebook**
+Preferred Communications: **Facebook**
+Meetings: _to be allocated_
