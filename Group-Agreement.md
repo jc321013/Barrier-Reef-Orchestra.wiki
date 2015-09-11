@@ -12,3 +12,5 @@ Jack Walsh
 - Mobile: 0498 837 309
 - Email: jack.walsh@my.jcu.edu
 - Github: Jack-Walsh
+
+PREFERRED COMMUNICATION: **Facebook**
