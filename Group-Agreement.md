@@ -18,4 +18,5 @@ Preferred Communications: **Facebook**
 Meetings: _to be allocated_
 
 _**"If you can't make a meeting just let us know and we will go from there"**_
+
 Insufficient Work Ethic: If it starts to impact on the project task, it will be addressed academically
