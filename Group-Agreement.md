@@ -1,7 +1,10 @@
 Group Members:
 
 Ashlee Ryland:
-- _to be added_
+- Mobile: _to be added_
+- Email: _to be added_
+- Github: _to be added_
+
  
 Jared Marcolongo:
 - Mobile: 0437 375 721
@@ -20,4 +23,3 @@ Meetings: _to be allocated_
 _**"If you can't make a meeting just let us know and we will go from there"**_
 
 Insufficient Work Ethic: If it starts to impact on the project task, it will be addressed academically
-
