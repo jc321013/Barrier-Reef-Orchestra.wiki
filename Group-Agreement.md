@@ -3,5 +3,12 @@ Group Members:
 Ashlee Ryland:
 - _to be added_
  
-- Jared Marcolongo
-- Jack Walsh
+Jared Marcolongo:
+- Mobile: 0437 375 721
+- Email: jared.marcolongo@my.jcu.edu.au
+- Github: Jc321013
+
+Jack Walsh
+- Mobile: 0498 837 309
+- Email: jack.walsh@my.jcu.edu
+- Github: Jack-Walsh
